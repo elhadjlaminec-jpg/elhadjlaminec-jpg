@@ -4,7 +4,7 @@
 
 🔎 Je recherche un **stage de 2 mois à partir du 31 mai 2027** en **support informatique** ou en **développement web**, en Île-de-France
 
-📍 Vanves (92)
+📍 Île-de-France
 
 ## 🛠️ Ce que j'apprends
 
