@@ -1,7 +1,9 @@
 # Bonjour, je suis El Hadji Lamine Camara 👋
 
 🎓 Étudiant en 1re année de **Bachelor Informatique et Développement** à l'**IPSSI** (Paris)
+
 🔎 Je recherche un **stage de 2 mois à partir du 31 mai 2027** en **support informatique** ou en **développement web**, en Île-de-France
+
 📍 Vanves (92)
 
 ## 🛠️ Ce que j'apprends
